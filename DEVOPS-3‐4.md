@@ -5,7 +5,7 @@ GitFlow : un modèle de ramification qui sépare les fonctionnalités, les corre
 GitHub Flow : un flux de travail simplifié axé sur les demandes d'extraction et les révisions de code.
 ## Pourquoi c'est important :
 Les flux de travail collaboratifs garantissent la qualité du code et rationalisent le travail d'équipe, en particulier dans les grands projets.
-### Here’s an example of a simple Git workflow (GitHub Flow):
+### Voici un exemple de flux de travail Git simple (GitHub Flow) :
 
 ```
 # Step 1: Clone the repository
