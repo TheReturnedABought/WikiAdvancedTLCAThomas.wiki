@@ -1,6 +1,10 @@
 # 1. Décorateurs (PY2-1)
-A decorator modifies a function’s behavior without changing its core implementation.
-Here’s an example:
+## Que sont les décorateurs ?
+Les décorateurs sont une fonctionnalité puissante de Python qui permet de modifier ou d'étendre le comportement d'une fonction sans modifier son code source.
+## Pourquoi c'est important :
+Comprendre les décorateurs permet d'obtenir un code propre, modulaire et réutilisable, en particulier dans les projets complexes.
+
+## En voici un exemple :
 
 ```
 # Define a decorator that logs the execution time of a function
@@ -30,13 +34,18 @@ Output:
 Function completed!  
 slow_function executed in 2.0001 seconds
 ```
-Explanation:
+## Explication :
 
-The timing_decorator calculates and prints how long the function takes to execute.
-The @timing_decorator syntax wraps the slow_function with this behavior.
+Le décorateur de temps calcule et imprime la durée d'exécution de la fonction.
+La syntaxe @timing_decorator intègre la fonction slow_function avec ce comportement.
+
 # 2. Générateurs (PY2-2)
-Generators are used to create iterables without storing the entire sequence in memory.
+## Qu'est-ce qu'un générateur ?
+Les générateurs constituent un moyen efficace d'itérer sur des données, car ils produisent des éléments un par un à l'aide du mot-clé yield, au lieu de tout charger en mémoire.
+## Pourquoi c'est important :
+Les générateurs sont essentiels à l'optimisation des performances, en particulier lorsque l'on travaille avec de grands ensembles de données ou des flux de données en temps réel.
 
+## En voici un exemple :
 
 ```
 # A generator to yield even numbers up to n
@@ -58,11 +67,16 @@ Output:
 6
 8
 ```
-Explanation:
+## Explication :
 
-The yield keyword generates values on demand, saving memory compared to returning a full list.
+Le mot-clé yield génère des valeurs à la demande, ce qui permet d'économiser de la mémoire par rapport au renvoi d'une liste complète.
 # 3. Fonctions Lambda (PY2-3)
-Lambda functions provide concise, anonymous functions.
+## Qu'est-ce qu'une fonction lambda ?
+Les fonctions lambda sont de petites fonctions anonymes définies à l'aide du mot-clé lambda. Elles sont principalement utilisées pour des opérations simples pour lesquelles il ne serait pas nécessaire d'écrire une fonction complète.
+## Pourquoi c'est important :
+Les fonctions lambda favorisent un code concis et lisible pour les tâches simples.
+
+## En voici un exemple :
 
 ```
 # Use lambda to sort a list of dictionaries by age
@@ -78,11 +92,18 @@ Output:
 ```
 [{'name': 'Bob', 'age': 20}, {'name': 'Alice', 'age': 25}, {'name': 'Eve', 'age': 30}]
 ```
-Explanation:
+## Explication :
 
-The lambda function extracts the 'age' key for sorting.
+La fonction lambda extrait la clé « âge » pour le tri.
 # 4. Filtres et Maps (PY2-4)
-Use filter() and map() for efficient data manipulation.
+## Que sont les fonctions filter() et map() ?
+filter() applique une fonction à une table itérative et renvoie uniquement les éléments qui remplissent une condition.
+map() applique une fonction à chaque élément d'une table itérative et le transforme.
+## Importance de l'outil :
+Ces outils offrent une approche de programmation fonctionnelle en Python, permettant une manipulation propre et efficace des données.
+
+## En voici un exemple :
+
 ```
 
 numbers = [1, 2, 3, 4, 5, 6]
@@ -104,7 +125,13 @@ Even numbers: [2, 4, 6]
 Squared numbers: [1, 4, 9, 16, 25, 36]
 ```
 # 5. Expressions Régulières (PY2-5)
-Regular expressions are powerful for text processing.
+## Que sont les expressions régulières (Regex) ?
+Les expressions régulières sont des séquences de caractères qui définissent des modèles de recherche, utilisés pour la correspondance, l'analyse et la manipulation de chaînes de caractères.
+## Pourquoi c'est important :
+Les expressions régulières sont un outil indispensable pour le traitement du texte, car elles constituent un moyen robuste de valider, de nettoyer et d'extraire des données.
+
+## En voici un exemple :
+
 ```
 import re
 
@@ -124,6 +151,6 @@ Output:
 Email: example@example.com  
 Phone: +1234567890
 ```
-Explanation:
+## Explication :
 
-The re.search() function uses regular expressions to extract patterns.
+La fonction re.search() utilise des expressions régulières pour extraire des motifs.
