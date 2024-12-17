@@ -1,4 +1,4 @@
-1. Décorateurs (PY2-1)
+# 1. Décorateurs (PY2-1)
 A decorator modifies a function’s behavior without changing its core implementation.
 Here’s an example:
 
@@ -34,7 +34,7 @@ Explanation:
 
 The timing_decorator calculates and prints how long the function takes to execute.
 The @timing_decorator syntax wraps the slow_function with this behavior.
-2. Générateurs (PY2-2)
+# 2. Générateurs (PY2-2)
 Generators are used to create iterables without storing the entire sequence in memory.
 
 
@@ -61,7 +61,7 @@ Output:
 Explanation:
 
 The yield keyword generates values on demand, saving memory compared to returning a full list.
-3. Fonctions Lambda (PY2-3)
+# 3. Fonctions Lambda (PY2-3)
 Lambda functions provide concise, anonymous functions.
 
 ```
@@ -81,7 +81,7 @@ Output:
 Explanation:
 
 The lambda function extracts the 'age' key for sorting.
-4. Filtres et Maps (PY2-4)
+# 4. Filtres et Maps (PY2-4)
 Use filter() and map() for efficient data manipulation.
 ```
 
@@ -103,7 +103,7 @@ Output:
 Even numbers: [2, 4, 6]
 Squared numbers: [1, 4, 9, 16, 25, 36]
 ```
-5. Expressions Régulières (PY2-5)
+# 5. Expressions Régulières (PY2-5)
 Regular expressions are powerful for text processing.
 ```
 import re
