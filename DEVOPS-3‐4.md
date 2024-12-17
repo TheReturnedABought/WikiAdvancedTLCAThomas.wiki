@@ -25,9 +25,9 @@ git push origin feature-new-functionality
 
 # Step 5: Create a Pull Request on GitHub
 ```
-Explanation:
+## Explication :
 
-This workflow follows the standard GitHub Flow process: branch, commit, push, and open a pull request.
+Ce flux de travail suit le processus standard de GitHub Flow : branch, commit, push, et ouverture d'une pull request.
 
 # DEVOPS-4: Automatiser une ou plusieurs étapes du cycle DevOps (CI/CD)
 ## Qu'est-ce que la CI/CD ?
@@ -67,7 +67,7 @@ jobs:
         python -m unittest discover tests
 ```
 
-Explication :
+## Explication :
 
 Le flux de travail s'exécute sur les événements de requête push ou pull.
 Il vérifie le code, configure Python, installe les dépendances et exécute les tests en utilisant unittest.
