@@ -1,1 +1,0 @@
-Ceci s'agit d'un résumé de certains points avancés sur le tlca.
